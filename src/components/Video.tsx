@@ -6,7 +6,7 @@ import { VideoMetadata } from '../interfaces';
 export const Video = ({ data }: { data: VideoMetadata }) => {
   const videoRef = useRef<HTMLVideoElement>(null);
   return (
-    <Box>
+    <Box sx={{width: '100%'}}>
       <h1>{data.title}</h1>
       <p>{data.description}</p>
       <Box sx={{ width: '100%', height: '500px' }}>
